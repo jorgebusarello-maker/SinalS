@@ -1,0 +1,5 @@
+{
+  "name": "Analisador de Projetos de Sinalização Viária",
+  "description": "Uma aplicação para analisar projetos de sinalização viária, quantificando a sinalização vertical e horizontal a partir de uma imagem do projeto. Utiliza a API Gemini para extrair dados estruturados.",
+  "requestFramePermissions": []
+}
